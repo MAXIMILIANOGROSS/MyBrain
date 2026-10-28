@@ -21,3 +21,7 @@ A "second self" for your business. Every day it **observes real data**, **propos
 Created by **Maximiliano Olmos Sanchez** · Developer · Island Crew · https://github.com/MAXIMILIANOGROSS
 
 If you use or adapt this project, please keep this credit and the LICENSE notice.
+
+## Capabilities
+
+See [docs/CAPABILITIES.md](docs/CAPABILITIES.md) for an honest inventory of what is implemented, tested, and what still lives in island-crew-web. Run `npm test` for the pure-logic suite.
