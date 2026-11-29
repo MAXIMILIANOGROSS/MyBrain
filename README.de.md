@@ -4,8 +4,6 @@
 
 <img src="docs/assets/ui/hero-de.svg" alt="MyBrain" width="100%">
 
-<img src="docs/assets/video.webp" alt="MYBRAIN" width="100%">
-
 <a href="#a-what"><img src="docs/assets/ui/nav-de-what.svg" alt="WAS ES IST" height="44"></a> <a href="#a-loop"><img src="docs/assets/ui/nav-de-loop.svg" alt="DIE SCHLEIFE" height="44"></a> <a href="#a-safety"><img src="docs/assets/ui/nav-de-safety.svg" alt="SICHERHEIT" height="44"></a> <a href="#a-start"><img src="docs/assets/ui/nav-de-start.svg" alt="SCHNELLSTART" height="44"></a> <a href="#a-arch"><img src="docs/assets/ui/nav-de-arch.svg" alt="ARCHITEKTUR" height="44"></a> <a href="#a-license"><img src="docs/assets/ui/nav-de-license.svg" alt="LIZENZ" height="44"></a>
 
 <h3>Ein „zweites Ich“ für dein Geschäft: eine messbare Aktion pro Tag, von dir freigegeben und mit echten Daten gemessen.</h3>
@@ -65,6 +63,8 @@ MyBrain ist ein **zweites Ich** für dein Geschäft. Jeden Tag **beobachtet es e
 5. Automatisch: in GitHub die Secrets (`SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY`, `LLM_*`) und die Variable `MAXI_ACTIVO=true` setzen.
 
 `npm test` führt die Tests der reinen Logik aus (ohne Netz), auch in der CI bei jedem Push.
+
+<div align="center"><img src="docs/assets/video.webp" alt="MYBRAIN" width="100%"></div>
 
 <a id="a-arch"></a>
 

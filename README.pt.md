@@ -4,8 +4,6 @@
 
 <img src="docs/assets/ui/hero-pt.svg" alt="MyBrain" width="100%">
 
-<img src="docs/assets/video.webp" alt="MYBRAIN" width="100%">
-
 <a href="#a-what"><img src="docs/assets/ui/nav-pt-what.svg" alt="O QUE É" height="44"></a> <a href="#a-loop"><img src="docs/assets/ui/nav-pt-loop.svg" alt="O CICLO" height="44"></a> <a href="#a-safety"><img src="docs/assets/ui/nav-pt-safety.svg" alt="SEGURANÇA" height="44"></a> <a href="#a-start"><img src="docs/assets/ui/nav-pt-start.svg" alt="COMEÇAR" height="44"></a> <a href="#a-arch"><img src="docs/assets/ui/nav-pt-arch.svg" alt="ARQUITETURA" height="44"></a> <a href="#a-license"><img src="docs/assets/ui/nav-pt-license.svg" alt="LICENÇA" height="44"></a>
 
 <h3>Um «segundo eu» para o teu negócio: uma ação mensurável por dia, aprovada por ti e medida com dados reais.</h3>
@@ -65,6 +63,8 @@ MyBrain é um **segundo eu** para o teu negócio. Todos os dias **observa dados 
 5. Automático: no GitHub adiciona os segredos (`SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY`, `LLM_*`) e a variável `MAXI_ACTIVO=true`.
 
 `npm test` corre os testes da lógica pura (sem rede), também em CI a cada envio.
+
+<div align="center"><img src="docs/assets/video.webp" alt="MYBRAIN" width="100%"></div>
 
 <a id="a-arch"></a>
 
