@@ -90,6 +90,8 @@ L = {
  credit=f"Creado por **{ME}** para Island Crew", made="Hecho en Canarias 🌴",
  h=["🧠 Qué es", "🔁 El ciclo", "🛡️ Seguro por diseño", "🚀 Empezar", "🏗️ Arquitectura", "🛠️ Tecnología", "📋 Capacidades", "📜 Licencia y créditos"]),
 }
+from readme_langs_extra import EXTRA
+L.update(EXTRA)
 
 
 def svgs():
