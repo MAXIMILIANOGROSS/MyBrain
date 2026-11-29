@@ -4,6 +4,8 @@
 
 <img src="docs/assets/ui/hero-zh.svg" alt="MyBrain" width="100%">
 
+<img src="docs/assets/video.webp" alt="MYBRAIN" width="100%">
+
 <a href="#a-what"><img src="docs/assets/ui/nav-zh-what.svg" alt="简介" height="44"></a> <a href="#a-loop"><img src="docs/assets/ui/nav-zh-loop.svg" alt="循环" height="44"></a> <a href="#a-safety"><img src="docs/assets/ui/nav-zh-safety.svg" alt="安全" height="44"></a> <a href="#a-start"><img src="docs/assets/ui/nav-zh-start.svg" alt="快速开始" height="44"></a> <a href="#a-arch"><img src="docs/assets/ui/nav-zh-arch.svg" alt="架构" height="44"></a> <a href="#a-license"><img src="docs/assets/ui/nav-zh-license.svg" alt="许可" height="44"></a>
 
 <h3>为你的生意打造的“第二个自己”：每天一个可衡量的行动，由你批准，用真实数据衡量。</h3>

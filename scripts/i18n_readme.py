@@ -62,7 +62,7 @@ def run(key):
                 s, n = re.subn(cfg["banner_re"], lambda m: hero_tag(cfg, l), s, count=1)
                 if not n: print("  aviso: banner no encontrado en", f)
         if cfg.get("anim") and cfg["anim"] not in s:
-            s = s.replace(hero_tag(cfg, l), hero_tag(cfg, l) + "\n\n" + anim_tag(cfg), 1)
+            s = re.sub(r'(<img src="' + re.escape(cfg["ui"]) + r'/hero-' + l + r'\.svg"[^>]*>)', lambda m: m.group(1) + "\n\n" + anim_tag(cfg), s, count=1)
         open(f, "w", encoding="utf-8").write(s)
     for l, _ in LANGS:
         if l not in cfg["files"]:

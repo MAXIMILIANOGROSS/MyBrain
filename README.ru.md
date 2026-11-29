@@ -4,6 +4,8 @@
 
 <img src="docs/assets/ui/hero-ru.svg" alt="MyBrain" width="100%">
 
+<img src="docs/assets/video.webp" alt="MYBRAIN" width="100%">
+
 <a href="#a-what"><img src="docs/assets/ui/nav-ru-what.svg" alt="ЧТО ЭТО" height="44"></a> <a href="#a-loop"><img src="docs/assets/ui/nav-ru-loop.svg" alt="ЦИКЛ" height="44"></a> <a href="#a-safety"><img src="docs/assets/ui/nav-ru-safety.svg" alt="БЕЗОПАСНОСТЬ" height="44"></a> <a href="#a-start"><img src="docs/assets/ui/nav-ru-start.svg" alt="БЫСТРЫЙ СТАРТ" height="44"></a> <a href="#a-arch"><img src="docs/assets/ui/nav-ru-arch.svg" alt="АРХИТЕКТУРА" height="44"></a> <a href="#a-license"><img src="docs/assets/ui/nav-ru-license.svg" alt="ЛИЦЕНЗИЯ" height="44"></a>
 
 <h3>«Второе я» для твоего бизнеса: одно измеримое действие в день, одобренное тобой и измеренное на реальных данных.</h3>

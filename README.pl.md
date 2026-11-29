@@ -4,6 +4,8 @@
 
 <img src="docs/assets/ui/hero-pl.svg" alt="MyBrain" width="100%">
 
+<img src="docs/assets/video.webp" alt="MYBRAIN" width="100%">
+
 <a href="#a-what"><img src="docs/assets/ui/nav-pl-what.svg" alt="CO TO JEST" height="44"></a> <a href="#a-loop"><img src="docs/assets/ui/nav-pl-loop.svg" alt="PĘTLA" height="44"></a> <a href="#a-safety"><img src="docs/assets/ui/nav-pl-safety.svg" alt="BEZPIECZEŃSTWO" height="44"></a> <a href="#a-start"><img src="docs/assets/ui/nav-pl-start.svg" alt="SZYBKI START" height="44"></a> <a href="#a-arch"><img src="docs/assets/ui/nav-pl-arch.svg" alt="ARCHITEKTURA" height="44"></a> <a href="#a-license"><img src="docs/assets/ui/nav-pl-license.svg" alt="LICENCJA" height="44"></a>
 
 <h3>„Drugie ja” dla twojej firmy: jedno mierzalne działanie dziennie, zatwierdzone przez ciebie i zmierzone na prawdziwych danych.</h3>

@@ -4,6 +4,8 @@
 
 <img src="docs/assets/ui/hero-en.svg" alt="MyBrain" width="100%">
 
+<img src="docs/assets/video.webp" alt="MYBRAIN" width="100%">
+
 <a href="#a-what"><img src="docs/assets/ui/nav-en-what.svg" alt="WHAT IT IS" height="44"></a> <a href="#a-loop"><img src="docs/assets/ui/nav-en-loop.svg" alt="THE LOOP" height="44"></a> <a href="#a-safety"><img src="docs/assets/ui/nav-en-safety.svg" alt="SAFETY" height="44"></a> <a href="#a-start"><img src="docs/assets/ui/nav-en-start.svg" alt="QUICK START" height="44"></a> <a href="#a-arch"><img src="docs/assets/ui/nav-en-arch.svg" alt="ARCHITECTURE" height="44"></a> <a href="#a-license"><img src="docs/assets/ui/nav-en-license.svg" alt="LICENSE" height="44"></a>
 
 <h3>A “second self” for your business: one measurable action a day, approved by you, measured with real data.</h3>
